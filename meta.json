@@ -1,0 +1,31 @@
+{
+ "id": "w258",
+ "repo": "reishoinshureijukakan",
+ "repository": "https://github.com/boku-kai/reishoinshureijukakan",
+ "title": "隷書引首 霊寿花館",
+ "writer": "趙之謙",
+ "script": "隷書",
+ "era": "清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E8%B6%99%E4%B9%8B%E8%AC%99_%E9%9A%B8%E6%9B%B8%E5%BC%95%E9%A6%96_%E5%8D%B7-The_Lingshouhua_Studio_MET_2000_514_50.jpeg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E6%B8%85_%E8%B6%99%E4%B9%8B%E8%AC%99_%E9%9A%B8%E6%9B%B8%E5%BC%95%E9%A6%96_%E5%8D%B7-The_Lingshouhua_Studio_MET_2000_514_50.jpeg",
+   "width": 900,
+   "height": 339,
+   "license": "CC0",
+   "artist": "Zhao Zhiqian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Panel; Calligraphy",
+   "date": "1863date QS:P571,+1863-00-00T00:00:00Z/9"
+  }
+ ],
+ "books": []
+}
